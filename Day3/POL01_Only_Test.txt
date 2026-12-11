@@ -1,0 +1,4 @@
+POL-01 ONLY TEST
+Query: Can I get a refund within seven days?
+Retrieved Policy: POL-01
+Similarity Score: 0.6485

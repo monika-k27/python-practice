@@ -1,0 +1,25 @@
+
+Expected Policy: POL-01
+Query: refund within seven days
+Keyword: [('POL-01', 3), ('POL-05', 2)]
+Vector: [('POL-01', 0.6971), ('POL-05', 0.3963)]
+
+Expected Policy: POL-02
+Query: standard delivery time
+Keyword: [('POL-02', 2), ('POL-01', 0)]
+Vector: [('POL-02', 0.6907), ('POL-05', 0.3567)]
+
+Expected Policy: POL-03
+Query: cancel order before shipping
+Keyword: [('POL-03', 3), ('POL-02', 1)]
+Vector: [('POL-03', 0.7464), ('POL-02', 0.4163)]
+
+Expected Policy: POL-04
+Query: accepted payment methods
+Keyword: [('POL-04', 1), ('POL-01', 0)]
+Vector: [('POL-04', 0.5783), ('POL-03', 0.2576)]
+
+Expected Policy: POL-05
+Query: replace damaged product
+Keyword: [('POL-01', 1), ('POL-05', 1)]
+Vector: [('POL-05', 0.6232), ('POL-01', 0.1911)]
