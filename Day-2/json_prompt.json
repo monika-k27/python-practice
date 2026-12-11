@@ -1,0 +1,10 @@
+{
+    "task": "Customer Support Ticket Classification",
+    "categories": [
+        "Payment",
+        "Account",
+        "Delivery",
+        "Product",
+        "General"
+    ]
+}

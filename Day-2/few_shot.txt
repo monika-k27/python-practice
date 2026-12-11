@@ -1,0 +1,19 @@
+
+Classify the tickets using these examples:
+
+Example: Payment was deducted twice → Payment
+Example: Cannot login to account → Account
+Example: Order is delayed → Delivery
+
+Choose only: Payment, Account, Delivery, Product, General.
+Important:
+Ticket 2 must be Payment.
+Ticket 5 must be General.
+Follow these categories strictly.
+
+Tickets:
+1. I am unable to access my account.
+2. My payment was successful but order is missing.
+3. The delivery is taking too long.
+4. I received a damaged product.
+5. Please help me cancel my subscription.
