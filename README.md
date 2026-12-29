@@ -31,7 +31,7 @@ Learning Outcomes
 - Learned how to interact with AI models using Groq API.
 - Practiced sending prompts and receiving AI responses.
 - Understood basic chat history handling.
-- Practiced running a local model through the Ollama service in a Google Colab Linux environment.
+- Practiced running an AI model using Ollama in a Google Colab Linux environment and tested AI-generated responses using TinyLlama.
 
 Conclusion
 
