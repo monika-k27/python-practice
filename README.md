@@ -1,32 +1,40 @@
-1Python Practice – AI Workshop
-
-Day 1 – Python Fundamentals
+Python Practice – AI Workshop
+Day 1 – Groq API and Ollama Practice
 
 Introduction
 
-Day 1 focused on learning the basics of Python programming and understanding how Python is used in AI applications.
+Day 1 focused on exploring Large Language Models (LLMs) using Groq API and Ollama.
 
 Topics Covered
 
-- Introduction to Python programming.
-- Variables and data types.
-- Lists, dictionaries and basic data structures.
-- Conditional statements and loops.
-- Functions and basic Python operations.
-- Practiced Python programs and exercises.
+- Connecting to Groq API using Python.
+- Sending messages to an AI model.
+- Creating AI chat conversations.
+- Making direct API requests.
+- Maintaining chat history.
+- Installing Ollama in Google Colab.
+- Downloading and running the TinyLlama model.
+- Testing AI-generated responses.
 
 Tools Used
 
 - Python
 - Google Colab
+- Groq API
+- Ollama
+- TinyLlama
 
 Learning Outcomes
 
-- Understood the basic concepts of Python.
-- Practiced writing and executing Python code.
-- Learned how to work with different data types and functions.
+- Learned how to interact with AI models using Groq API.
+- Practiced sending prompts and receiving AI responses.
+- Understood basic chat history handling.
+- Practiced running a local model through the Ollama service in a Google Colab Linux environment.
 
----
+Conclusion
+
+Successfully completed practical exercises using Groq API and Ollama and received AI-generated responses.
+
 
 Day 2 – AI Ticket Analyzer
 
