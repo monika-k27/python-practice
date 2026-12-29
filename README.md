@@ -1,4 +1,6 @@
 Python Practice – AI Workshop
+
+
 Day 1 – Groq API and Ollama Practice
 
 Introduction
