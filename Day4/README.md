@@ -1,42 +1,35 @@
-Day 4 - Tool Calling
+Day 4 – Tool Calling and MCP
 
-Overview
+Introduction
 
-This project focuses on Tool Calling and Model Context Protocol (MCP) using Python and Large Language Models (LLMs).
-
-Objectives
-
-- Understand Tool Calling concepts.
-- Learn how LLMs interact with external tools.
-- Explore MCP Server and Client architecture.
-- Integrate LLMs with MCP.
-- Understand tool authorization and validation.
+Day 4 focused on understanding AI Tool Calling and Model Context Protocol (MCP), which enables AI applications to interact with external tools and data.
 
 Topics Covered
 
-1. Direct Function Calling
-2. MCP Server and Client
-3. LLM with MCP Integration
-4. MCP Resources and Prompts
-5. Tool Authorization and Validation
-6. Practical Implementation
+- Introduction to AI Tool Calling.
+- Understanding Tool Schemas and Function Execution.
+- Creating and Using Python Functions as Tools.
+- Learning about MCP Servers and Clients.
+- Discovering Available MCP Tools.
+- Calling Tools Through an MCP Client.
+- Understanding MCP Resources and Prompts.
+- Implementing Host Authorization and Permission Policies.
 
-Technologies Used
+Tools Used
 
 - Python
 - Google Colab
-- Transformers
-- Large Language Models (LLMs)
-- Model Context Protocol (MCP)
+- MCP SDK
+- Groq API
 
-Learning Outcome
+Learning Outcomes
 
-Learned how AI models use external tools through Python and how MCP helps connect AI applications with tools and resources.
+- Understood how AI interacts with external tools.
+- Learned the basic working of MCP Architecture.
+- Practiced MCP Tool Discovery and Execution.
+- Understood Access Permissions and Read-Only Operations.
+- Learned how authorization controls tool execution.
 
-Notebook
+Overall Conclusion
 
-"Day4_ToolCalling.ipynb"
-
-Status
-
-Completed
+Successfully completed the four workshop assignments and gained practical knowledge of Python fundamentals, AI-based ticket analysis, document analysis, AI Tool Calling, and Model Context Protocol (MCP).
